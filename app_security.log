@@ -1,0 +1,6 @@
+2026-11-24 08:57:18,465 [INFO] Basis data diinisialisasi dengan data awal SDG 4.
+2026-11-24 09:01:21,491 [WARNING] Pelanggaran validasi/keamanan: Kategori tidak valid. Pilihan: beasiswa, pelatihan
+2026-11-24 09:40:06,913 [INFO] Seed: 14 dari 14 program baru ditambahkan ke basis data.
+2026-11-24 09:40:38,151 [WARNING] Pelanggaran validasi/keamanan: Format ekspor tidak valid. Pilihan: csv, json
+2026-11-30 23:28:52,162 [INFO] Seed: 14/14 program baru ditambahkan.
+2026-11-30 23:30:02,220 [INFO] Login admin berhasil.
