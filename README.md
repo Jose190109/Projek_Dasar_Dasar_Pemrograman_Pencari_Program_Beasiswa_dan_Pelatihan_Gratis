@@ -55,6 +55,7 @@ Setelah program berjalan, saya akan melihat judul sederhana dan ringkasan jumlah
 
 Berikut kami jabarkan isi dan fungsi kode pada masing-masing dari 5 file program sesuai pembagiannya.
 1. `Okta_data_dan_konfigurasi.py`
+
 Nama: Okta Angriani Putri Simbolon  
 NIM: 261712029  
 
@@ -65,6 +66,7 @@ Pada file ini, saya menyusun seluruh pengaturan dasar, konstanta validasi, data 
 - Data Program (`SEED_PROGRAMS`) dan `get_seed_programs()`: Saya menyimpan 79 program beasiswa dan pelatihan gratis dalam bentuk `list` berisi `dict`, masing-masing memiliki field pada `KOLOM` (`title`, `provider`, `category`, `target_sdg4`, `level`, `cost`, `deadline_year`, `url`, `description`). Fungsi `get_seed_programs()` saya buat menggunakan perulangan `for` untuk mengembalikan salinan data sehingga data asli tetap terjaga.
 
 2. `Luviana_keamanan_dan_validasi.py`
+
 Nama: Luviana Br. Tarigan  
 NIM: 261712035  
 
@@ -76,6 +78,7 @@ Pada file ini, saya membuat fungsi-fungsi validasi dan normalisasi input agar da
 - `nama_file_csv_aman()`: Saya membersihkan nama file dengan perulangan `for` sehingga hanya karakter aman yang diperbolehkan, mengubahnya menjadi huruf kecil, memaksa ekstensi file menjadi `.csv`, dan mengarahkan penyimpanannya ke folder `exports`.
 
 3. `Adepia_basis_data_dan_ekspor.py`
+
 Nama: Adepia Br. Naibaho  
 NIM: 261712043  
 
@@ -88,6 +91,7 @@ Pada file ini, saya mengelola penyimpanan data di memori (tanpa SQLite/OOP) bese
 - `ekspor_csv()`: Saya menggunakan modul `csv` (`csv.DictWriter`) untuk menuliskan daftar program hasil tampilan/pencarian ke dalam file `.csv` saja.
 
 4. `Rasyid_tampilan_terminal.py`
+
 Nama: M. Rasyid Ridha  
 NIM: 261712033  
 
@@ -100,6 +104,7 @@ Pada file ini, saya mengatur seluruh tampilan antarmuka teks di terminal agar se
 - `cetak_program()`, `cetak_statistik()`, dan `cetak_detail()`: Saya menggunakan perulangan `for` untuk mencetak daftar program (mode lengkap maupun ringkas), ringkasan statistik per tahun, dan detail lengkap satu program berdasarkan ID.
 
 5. `Jose_menu_dan_utama.py`
+
 Nama: Jose Amando Tarigan  
 NIM: 261712041  
 
